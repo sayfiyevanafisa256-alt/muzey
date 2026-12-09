@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksponat — Meros virtual muzeyi</title>
+<meta name="description" content="Eksponat haqida batafsil ma’lumot: tarix, material, joylashuv va litsenziya.">
+<meta name="theme-color" content="#23407a">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Asosiy mazmunga o‘tish</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Asosiy menyu">
+    <a class="logo" href="index.html" aria-label="Meros virtual muzeyi — bosh sahifa">
+      <img class="logo-mark" src="assets/img/logo.svg" alt="">
+      <span>Meros<small>Virtual muzey</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="katalog.html">Katalog</a></li>
+        <li><a href="korgazma.html">Virtual ko‘rgazma</a></li>
+        <li><a href="loyiha.html">Loyiha haqida</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main" class="container">
+  <nav class="breadcrumb" aria-label="Sahifa yo‘li">
+    <a href="index.html">Bosh sahifa</a> / <a href="katalog.html">Katalog</a> / <span id="bc-name" aria-current="page"></span>
+  </nav>
+  <article class="detail">
+    <div>
+      <button class="detail-media" id="media" type="button" aria-label="Rasmni kattalashtirish" style="border:none;padding:0;width:100%">
+        <img id="ex-img" src="" alt="">
+      </button>
+      <p class="muted" style="font-size:.85rem;margin-top:.6rem">Rasm ustiga bosing — kattalashtirish. Ikki marta bosing — to‘liq ekranda ko‘rish.</p>
+    </div>
+    <div class="detail-info">
+      <span class="tag" id="ex-hall"></span>
+      <h1 id="ex-title" style="font-size:clamp(2.2rem,4vw,3.4rem);margin-top:.6rem"></h1>
+      <p id="ex-desc" style="font-size:1.08rem"></p>
+      <dl>
+        <dt>Davr</dt><dd id="d-davr"></dd>
+        <dt>Joy</dt><dd id="d-joy"></dd>
+        <dt>Material</dt><dd id="d-mat"></dd>
+        <dt>Litsenziya</dt><dd id="d-lic"></dd>
+      </dl>
+      <div class="actions">
+        <a class="btn btn-primary" id="to-gallery" href="#">Ko‘rgazmada ko‘rish</a>
+        <button class="btn btn-ghost" type="button" id="fav" aria-pressed="false" style="color:var(--terra)"></button>
+        <button class="btn btn-ghost" type="button" id="share" style="color:var(--lapis)">Ulashish</button>
+      </div>
+    </div>
+  </article>
+  <section aria-labelledby="rel-title" style="padding-top:1rem">
+    <h2 id="rel-title">Shu zaldagi boshqa eksponatlar</h2>
+    <div class="grid" id="related" style="margin-top:1.5rem"></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Meros — virtual muzey</strong><br>
+      “Web dizayn” fani, mustaqil ish №1 · 22-variant<br>
+      Muallif: Sayfiyeva Nafisa Saydullo qizi · <span class="year"></span>
+    </div>
+    <div>
+      Rasmlar: <a href="https://commons.wikimedia.org" rel="noopener" target="_blank">Wikimedia Commons</a> (jamoat mulki va ochiq litsenziyalar).<br>
+      Muzey nomi o‘quv loyihasi uchun o‘ylab topilgan.
+    </div>
+  </div>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/eksponat.js"></script>
+</body>
+</html>

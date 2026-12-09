@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bosh sahifa — Meros virtual muzeyi</title>
+<meta name="description" content="Meros — O‘zbekiston madaniy merosi bo‘yicha virtual ko‘rgazma platformasi: eksponatlar katalogi va interaktiv ko‘rgazma zallari.">
+<meta name="theme-color" content="#23407a">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Asosiy mazmunga o‘tish</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Asosiy menyu">
+    <a class="logo" href="index.html" aria-label="Meros virtual muzeyi — bosh sahifa">
+      <img class="logo-mark" src="assets/img/logo.svg" alt="">
+      <span>Meros<small>Virtual muzey</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">Bosh sahifa</a></li>
+        <li><a href="katalog.html">Katalog</a></li>
+        <li><a href="korgazma.html">Virtual ko‘rgazma</a></li>
+        <li><a href="loyiha.html">Loyiha haqida</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-bg" id="hero-bg" src="" alt="">
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">Virtual ko‘rgazma platformasi</span>
+        <h1 id="hero-title">Ming yillik meros — bir bosishda</h1>
+        <p>Afrosiyob freskalari, Buxoro so‘zanalari va Ulug‘bek rasadxonasi. Muzeyga bormasdan zallarni aylaning, eksponatlarni yaqindan ko‘ring va tarixini tinglang.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="korgazma.html">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            Ko‘rgazmaga kirish
+          </a>
+          <a class="btn btn-ghost" href="katalog.html">Eksponatlar katalogi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="Platforma ko‘rsatkichlari">
+      <div class="stat"><b id="stat-exhibits">0</b><span>eksponat</span></div>
+      <div class="stat"><b id="stat-halls">0</b><span>virtual zal</span></div>
+      <div class="stat"><b>13</b><span>asrlik tarix</span></div>
+      <div class="stat"><b>24/7</b><span>ochiq, bepul</span></div>
+    </div>
+  </div>
+
+  <section aria-labelledby="halls-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Ko‘rgazma zallari</span>
+          <h2 id="halls-title">To‘rt zal, to‘rt hikoya</h2>
+        </div>
+        <p class="muted">Har bir zal alohida mavzuga bag‘ishlangan. Zalni tanlang — virtual ko‘rgazma shu joydan boshlanadi.</p>
+      </div>
+      <div class="halls" id="halls"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="featured-title" style="background:var(--surface);border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Tanlangan eksponatlar</span>
+          <h2 id="featured-title">Kollektsiya durdonalari</h2>
+        </div>
+        <a class="btn btn-ghost" href="katalog.html" style="color:var(--lapis)">Barchasini ko‘rish →</a>
+      </div>
+      <div class="grid" id="featured"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="how-title">
+    <div class="container">
+      <span class="eyebrow">Qanday ishlaydi</span>
+      <h2 id="how-title">Uch qadamda sayohat</h2>
+      <div class="steps" style="margin-top:2rem">
+        <div class="step reveal"><h3>Zalni tanlang</h3><p class="muted">Mavzu bo‘yicha to‘rtta zaldan birini tanlang yoki katalogdan qidiring.</p></div>
+        <div class="step reveal"><h3>Zal bo‘ylab yuring</h3><p class="muted">Strelkalar, klaviatura yoki barmoq surish bilan eksponatdan eksponatga o‘ting.</p></div>
+        <div class="step reveal"><h3>Tinglang va saqlang</h3><p class="muted">Audiogidni yoqing, rasmni kattalashtiring va yoqqanlarini sevimlilarga qo‘shing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="cta reveal">
+        <div>
+          <h2>Avtomatik ekskursiyani boshlang</h2>
+          <p>“Ekskursiya” rejimida ko‘rgazma o‘zi harakatlanadi, audiogid esa har bir eksponat haqida so‘zlab beradi.</p>
+        </div>
+        <div><a class="btn btn-light" href="korgazma.html?tour=1">Ekskursiyani boshlash</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Meros — virtual muzey</strong><br>
+      “Web dizayn” fani, mustaqil ish №1 · 22-variant<br>
+      Muallif: Sayfiyeva Nafisa Saydullo qizi · <span class="year"></span>
+    </div>
+    <div>
+      Rasmlar: <a href="https://commons.wikimedia.org" rel="noopener" target="_blank">Wikimedia Commons</a> (jamoat mulki va ochiq litsenziyalar).<br>
+      Muzey nomi o‘quv loyihasi uchun o‘ylab topilgan.
+    </div>
+  </div>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

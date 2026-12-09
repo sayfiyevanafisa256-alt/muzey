@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loyiha haqida — Meros virtual muzeyi</title>
+<meta name="description" content="Mustaqil ish №1, 22-variant: muzey uchun virtual ko‘rgazma platformasi — konsepsiya, wireframe, dizayn tizimi va responsive yechimlar.">
+<meta name="theme-color" content="#23407a">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Asosiy mazmunga o‘tish</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Asosiy menyu">
+    <a class="logo" href="index.html" aria-label="Meros virtual muzeyi — bosh sahifa">
+      <img class="logo-mark" src="assets/img/logo.svg" alt="">
+      <span>Meros<small>Virtual muzey</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="katalog.html">Katalog</a></li>
+        <li><a href="korgazma.html">Virtual ko‘rgazma</a></li>
+        <li><a href="loyiha.html" aria-current="page">Loyiha haqida</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main" class="container">
+  <div class="page-head">
+    <span class="eyebrow">Mustaqil ish №1 · 22-variant</span>
+    <h1>Muzey uchun virtual ko‘rgazma platformasi</h1>
+    <p class="muted" style="max-width:680px">“Web dizayn” fani. Bajardi: <strong>Sayfiyeva Nafisa Saydullo qizi</strong>. Tayyor mahsulot: eksponatlar katalogi va virtual ko‘rgazma interfeysi.</p>
+  </div>
+
+  <div class="doc">
+    <nav class="toc" aria-label="Bo‘limlar">
+      <a href="#konsepsiya">1. Konsepsiya</a>
+      <a href="#auditoriya">2. Auditoriya</a>
+      <a href="#wireframe">3. Wireframe</a>
+      <a href="#dizayn">4. Yakuniy dizayn</a>
+      <a href="#responsive">5. Responsive</a>
+      <a href="#access">6. Accessibility</a>
+      <a href="#taqdimot">7. Taqdimot</a>
+    </nav>
+
+    <div>
+      <section id="konsepsiya">
+        <h2>1. Loyiha konsepsiyasi</h2>
+        <div class="two">
+          <div class="box"><h3>Muammo</h3><p class="muted">Ko‘plab muzey eksponatlari faqat jismoniy tashrif orqali ko‘riladi. Uzoq hududdagi o‘quvchilar, xorijlik sayyohlar va harakatlanishi cheklangan insonlar bu merosdan foydalana olmaydi. Mavjud muzey saytlari ko‘pincha faqat matn va kichik rasmlardan iborat.</p></div>
+          <div class="box"><h3>Yechim</h3><p class="muted">Zallar bo‘yicha tuzilgan virtual ko‘rgazma: haqiqiy zalni eslatuvchi “devor” ustida eksponatlar, yorug‘lik effekti, audiogid, avtomatik ekskursiya va qidiruv-filtrli katalog.</p></div>
+        </div>
+        <div class="box" style="margin-top:1.2rem">
+          <h3>Maqsadlar</h3>
+          <ul class="checklist">
+            <li>Eksponatni 2 ta bosishda topish (katalog → qidiruv/filtr).</li>
+            <li>Muzey zalida yurish hissini berish (3D perspektivali karusel).</li>
+            <li>Har bir eksponat haqida ishonchli ma’lumot va manba havolasi.</li>
+            <li>Telefon, planshet va kompyuterda bir xil qulaylik.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="auditoriya">
+        <h2>2. Maqsadli auditoriya</h2>
+        <div class="two">
+          <div class="box persona"><div class="avatar">DT</div><div><h3>Dilnoza, 16 yosh</h3><p class="muted">Maktab o‘quvchisi. Tarix darsiga taqdimot tayyorlaydi, telefondan foydalanadi. <b>Ehtiyoji:</b> tez qidiruv, sifatli rasm, ishonchli manba.</p></div></div>
+          <div class="box persona"><div class="avatar" style="background:var(--terra)">JM</div><div><h3>James, 34 yosh</h3><p class="muted">Xorijlik sayyoh. Safardan oldin nimani ko‘rishni rejalashtiradi. <b>Ehtiyoji:</b> vizual ko‘rgazma, qisqa tavsif, sevimlilar ro‘yxati.</p></div></div>
+          <div class="box persona"><div class="avatar" style="background:#1f7a7a">KR</div><div><h3>Karim aka, 67 yosh</h3><p class="muted">Nafaqadagi o‘qituvchi, ko‘rishi biroz zaif. <b>Ehtiyoji:</b> katta shrift, kontrast, audiogid, klaviatura bilan boshqarish.</p></div></div>
+          <div class="box persona"><div class="avatar" style="background:#7a5a1f">MS</div><div><h3>Madina, 28 yosh</h3><p class="muted">San’atshunos-tadqiqotchi. <b>Ehtiyoji:</b> davr va material bo‘yicha filtr, rasmni yaqindan ko‘rish, litsenziya ma’lumoti.</p></div></div>
+        </div>
+      </section>
+
+      <section id="wireframe">
+        <h2>3. Wireframe — asosiy sahifalar tuzilishi</h2>
+        <p class="muted">Dastlabki maketlar: bloklar joylashuvi va ierarxiya (desktop).</p>
+        <div class="three">
+          <div>
+            <div class="wire" style="grid-template-rows:20px 90px 30px 60px 50px 20px">
+              <div>Header + menyu</div><div>Hero: sarlavha + 2 tugma</div><div>Statistika</div>
+              <div style="grid-template-columns:repeat(4,1fr);display:grid;gap:4px;background:none;border:none;padding:0"><div>Zal</div><div>Zal</div><div>Zal</div><div>Zal</div></div>
+              <div>Tanlangan eksponatlar</div><div>Footer</div>
+            </div>
+            <p class="wire-label">Bosh sahifa</p>
+          </div>
+          <div>
+            <div class="wire" style="grid-template-rows:20px 30px 34px 18px 140px 20px">
+              <div>Header</div><div>Sarlavha</div><div>Qidiruv | Zal | Davr | Saralash | Ko‘rinish</div><div>Chiplar · natija soni</div>
+              <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:none;border:none;padding:0"><div>Karta</div><div>Karta</div><div>Karta</div><div>Karta</div><div>Karta</div><div>Karta</div></div>
+              <div>Footer</div>
+            </div>
+            <p class="wire-label">Katalog</p>
+          </div>
+          <div>
+            <div class="wire" style="grid-template-rows:20px 20px 120px 70px 20px">
+              <div>Header (qorong‘i)</div><div>Zal yorliqlari</div>
+              <div style="display:grid;grid-template-columns:20px 1fr 1.6fr 1fr 20px;gap:4px;background:none;border:none;padding:0"><div>‹</div><div>ramka</div><div>FAOL RAMKA</div><div>ramka</div><div>›</div></div>
+              <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:4px;background:none;border:none;padding:0"><div>Nomi, tavsif, Audiogid / Ekskursiya</div><div>Zal xaritasi</div></div>
+              <div>Footer</div>
+            </div>
+            <p class="wire-label">Virtual ko‘rgazma</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="dizayn">
+        <h2>4. Yakuniy dizayn va dizayn tizimi</h2>
+        <p class="muted">Ranglar Samarqand koshinlari (lojuvard), Afrosiyob freskalari (terrakota) va oltin naqshlardan olingan. Sarlavhalar uchun klassik serif — <b>Cormorant Garamond</b>, matn uchun o‘qilishi oson <b>Manrope</b>.</p>
+        <div class="swatches">
+          <div class="swatch"><i style="background:#23407a"></i><span><b>Lojuvard</b><br>#23407A</span></div>
+          <div class="swatch"><i style="background:#b04a32"></i><span><b>Terrakota</b><br>#B04A32</span></div>
+          <div class="swatch"><i style="background:#c9a24a"></i><span><b>Oltin</b><br>#C9A24A</span></div>
+          <div class="swatch"><i style="background:#f6f1e7"></i><span><b>Pergament</b><br>#F6F1E7</span></div>
+          <div class="swatch"><i style="background:#12161f"></i><span><b>Galereya</b><br>#12161F</span></div>
+          <div class="swatch"><i style="background:#1f7a7a"></i><span><b>Firuza</b><br>#1F7A7A</span></div>
+        </div>
+        <div class="box" style="margin-top:1.2rem">
+          <p style="font-family:var(--font-display);font-size:2.4rem;margin:0">Aa — Cormorant Garamond</p>
+          <p style="margin:0">Aa — Manrope · 16px asosiy matn, 1.6 qator oralig‘i</p>
+        </div>
+        <div class="two" style="margin-top:1.2rem">
+          <div class="box"><h3>Komponentlar</h3><p class="muted">Tugmalar (asosiy, shaffof), teglar, eksponat kartasi, filtr paneli, chiplar, toast-xabar, lightbox, zal yorlig‘i, oltin ramka.</p></div>
+          <div class="box"><h3>Mikroanimatsiyalar</h3><p class="muted">Kartaga hover — ko‘tarilish; ramka almashinuvi — 3D burilish va yorug‘lik; scroll — sekin paydo bo‘lish; hero — sekin zoom.</p></div>
+        </div>
+      </section>
+
+      <section id="responsive">
+        <h2>5. Responsive versiya</h2>
+        <table class="score">
+          <thead><tr><th>Ekran</th><th>O‘zgarishlar</th></tr></thead>
+          <tbody>
+            <tr><td><b>Desktop</b> ≥ 1024px</td><td>4 ustunli zallar, 5 ustunli filtr paneli (yopishqoq), ko‘rgazmada yonma-yon panel va xarita.</td></tr>
+            <tr><td><b>Planshet</b> 760–1024px</td><td>2 ustunli zallar, filtrlar 2 qatorda, ko‘rgazma paneli bir ustunda.</td></tr>
+            <tr><td><b>Mobil</b> &lt; 760px</td><td>Gamburger menyu, filtrlar bir ustunda, ramka ekranning 62% kengligida, barmoq bilan surish, 44px dan kichik bo‘lmagan bosish maydonlari.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="access">
+        <h2>6. Accessibility va foydalanish qulayligi</h2>
+        <ul class="checklist">
+          <li>“Asosiy mazmunga o‘tish” havolasi va semantik teglar (header, nav, main, article, footer).</li>
+          <li>Barcha rasmlarda mazmunli <code>alt</code> matni; bezak rasmlarida bo‘sh alt.</li>
+          <li>To‘liq klaviatura boshqaruvi: ← → bilan ko‘rgazma, Enter bilan kattalashtirish, Esc bilan yopish.</li>
+          <li>Aniq ko‘rinadigan oltin fokus chizig‘i (<code>:focus-visible</code>).</li>
+          <li><code>aria-live</code> orqali natija soni va eksponat nomi ekran o‘quvchiga e’lon qilinadi.</li>
+          <li>Matn va fon kontrasti WCAG AA talabiga mos (masalan, #1B1F2A / #F6F1E7).</li>
+          <li><code>prefers-reduced-motion</code> yoqilganda animatsiyalar o‘chiriladi.</li>
+          <li>Audiogid — ko‘rishi zaif foydalanuvchilar uchun ovozli tavsif.</li>
+          <li>Rasm yuklanmasa, naqshli zaxira tasvir ko‘rsatiladi.</li>
+        </ul>
+      </section>
+
+      <section id="taqdimot" style="border:none">
+        <h2>7. Taqdimot: baholash mezonlariga moslik</h2>
+        <table class="score">
+          <thead><tr><th>Mezon</th><th>Saytda qanday bajarilgan</th><th>Ball</th></tr></thead>
+          <tbody>
+            <tr><td>Muammo va foydalanuvchi ehtiyojiga moslik</td><td>Konsepsiya, 4 ta persona</td><td>2</td></tr>
+            <tr><td>UI/UX yechimlari va navigatsiya</td><td>4 sahifali tuzilma, breadcrumb, zal yorliqlari, xarita</td><td>2</td></tr>
+            <tr><td>Vizual dizayn va kompozitsiya</td><td>Milliy naqshlarga asoslangan rang va shrift tizimi</td><td>2</td></tr>
+            <tr><td>Responsive dizayn</td><td>3 ta breakpoint, mobil menyu, surish</td><td>2</td></tr>
+            <tr><td>Interaktivlik va funksional prototip</td><td>Qidiruv/filtr, 3D karusel, audiogid, ekskursiya, sevimlilar, zoom</td><td>2</td></tr>
+            <tr><td>Accessibility</td><td>Yuqoridagi 9 band</td><td>2</td></tr>
+            <tr><td>Yakuniy mahsulot taqdimoti</td><td>GitHub Pages’da ishlaydigan sayt + ushbu sahifa</td><td>3</td></tr>
+          </tbody>
+        </table>
+        <div class="actions" style="margin-top:1.5rem">
+          <a class="btn btn-primary" href="korgazma.html?tour=1">Namoyishni boshlash</a>
+          <a class="btn btn-ghost" href="katalog.html" style="color:var(--lapis)">Katalogni ochish</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Meros — virtual muzey</strong><br>
+      “Web dizayn” fani, mustaqil ish №1 · 22-variant<br>
+      Muallif: Sayfiyeva Nafisa Saydullo qizi · <span class="year"></span>
+    </div>
+    <div>
+      Rasmlar: <a href="https://commons.wikimedia.org" rel="noopener" target="_blank">Wikimedia Commons</a> (jamoat mulki va ochiq litsenziyalar).<br>
+      Muzey nomi o‘quv loyihasi uchun o‘ylab topilgan.
+    </div>
+  </div>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
